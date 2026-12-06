@@ -1,6 +1,7 @@
 # ESP32 Smart PWM Fan Controller
 
-A standalone, locally hosted Wi-Fi web application running directly on an ESP32 to control a 12V 8010 brushless cooling fan via an opto-isolated LR7843 MOSFET stage. Operates completely offline—no router, no internet, and no cloud dependencies.
+A standalone, locally hosted Wi-Fi web application running directly on an ESP32 to control a 12V 8010 brushless cooling fan—built as an external laptop exhaust cooler—via an opto-isolated LR7843 MOSFET stage. Operates completely offline, with no router, internet, or cloud dependencies.
+
 
 ![Platform](https://img.shields.io/badge/Platform-ESP32-blue)
 ![Framework](https://img.shields.io/badge/Framework-Arduino%20(PlatformIO)-orange)
