@@ -9,6 +9,14 @@ A standalone, locally hosted Wi-Fi web application running directly on an ESP32 
 
 ---
 
+### Dashboard Preview
+
+![ESP32 PWM Fan Controller web UI showing 95% speed, presets, and GPIO 26 PWM signal](docs/screenshots/dashboard-ui.png)
+
+*Served locally from the ESP32's Wi-Fi access point—no cloud or public demo URL.*
+
+---
+
 ## Features
 
 - **Offline Local Web UI:** Hosted directly from ESP32 flash (`PROGMEM`) over its own Wi-Fi access point.
